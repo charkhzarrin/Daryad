@@ -1,0 +1,39 @@
+name: شکل یه کلمه خراب شده
+description: یه حرف، نقطه یا فاصله سر جاش نیست
+body:
+  - type: input
+    id: word
+    attributes:
+      label: کدوم کلمه؟
+      description: خود کلمه رو تایپ کنید تا بتونم امتحانش کنم.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: چه ایرادی داره؟
+      description: اگه عکس دارید، همین‌جا بذارید.
+    validations:
+      required: true
+  - type: dropdown
+    id: weight
+    attributes:
+      label: کدوم وزن؟
+      description: وزن یعنی ضخامت حرف‌ها. اگه عوضش نکردید، معمولیه.
+      options:
+        - معمولی (Regular)
+        - نازک (Thin)
+        - خیلی سبک (ExtraLight)
+        - سبک (Light)
+        - متوسط (Medium)
+        - نیمه‌پررنگ (SemiBold)
+        - پررنگ (Bold)
+        - خیلی پررنگ (ExtraBold)
+        - سیاه (Black)
+        - چند تا وزن
+        - نمی‌دونم
+  - type: input
+    id: program
+    attributes:
+      label: توی چه برنامه‌ای؟
+      placeholder: ورد ۳۶۵، ویندوز ۱۱
