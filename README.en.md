@@ -5,7 +5,7 @@
 
 # Daryad font
 
-On Thursday, 9 July 2026, we lost our friend Darya. At the gathering we held for Darya, Sima had written something in Darya’s memory on a sticky note. I had never seen Sima’s handwriting before, and I found it really interesting. These things coming together gave me the idea of making a typeface in that same style, in memory of Darya, and calling it “Daryad”.
+On Thursday, 9 July 2026, we lost our friend Darya. At the gathering we held for Darya, Sima had written something in Darya’s memory on a sticky note. I had never seen Sima’s handwriting before, and I found it really interesting. These things coming together gave me the idea of making a typeface in that same style, in memory of Darya.
 
 Now that handwriting is a typeface. You can write Persian, Arabic and English with it. It is free, and you can use it wherever you like.
 
