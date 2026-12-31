@@ -3,10 +3,7 @@
   <img src="docs/images/hero-light.svg" width="100%" alt="Sticky notes on a wall with everyday messages in Persian: buy bread, dinner is in the fridge, call when you arrive, do not forget to smile. The green one in front says Daryad">
 </picture></p>
 
-<h1 align="left"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/title-en-dark.svg">
-  <img src="docs/images/title-en-light.svg" alt="Daryad">
-</picture></h1>
+# Daryad font
 
 On Thursday, 9 July, we lost our friend Darya. At the gathering we held for Darya, Sima had written something in Darya’s memory on a sticky note. I had never seen Sima’s handwriting before, and I found it really interesting. These things coming together gave me the idea of making a typeface in that same style, in memory of Darya, and calling it “Daryad”.
 
