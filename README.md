@@ -15,9 +15,13 @@
 
 **مرتضی چرخ‌زرین**
 
-### [دانلود فونت](../../releases/latest)
+<p dir="rtl">
+  <a href="https://github.com/charkhzarrin/Daryad/releases/latest/download/Daryad-Regular.ttf"><img src="docs/images/button-regular.svg" height="36" alt="دانلود وزن معمولی"></a>
+  <a href="https://github.com/charkhzarrin/Daryad/releases/latest/download/Daryad.zip"><img src="docs/images/button-all.svg" height="36" alt="دانلود همهٔ وزن‌ها"></a>
+  <a href="https://github.com/charkhzarrin/Daryad/releases/latest"><img src="docs/images/button-page.svg" height="36" alt="صفحهٔ دانلود"></a>
+</p>
 
-[چطور نصبش کنم؟](#install) · [سؤال‌های پرتکرار](#faq) · [توی هر نسخه چی عوض شده؟](CHANGELOG.md) · [صفحهٔ انگلیسی](README.en.md)
+[کدوم فایل رو بگیرم؟](#download) · [چطور نصبش کنم؟](#install) · [سؤال‌های پرتکرار](#faq) · [توی هر نسخه چی عوض شده؟](CHANGELOG.md) · [صفحهٔ انگلیسی](README.en.md)
 
 ## <a id="text"></a>نوشته‌هاش این شکلیه
 
@@ -47,13 +51,15 @@
 
 ## <a id="download"></a>کدوم فایل رو بگیرم؟
 
-برید [صفحهٔ دانلود](../../releases/latest) و از پایینش، قسمت Assets، فایلی رو بگیرید که اسمش با Daryad شروع می‌شه و آخرش zip داره، مثل `Daryad-1.121.zip`. اون‌هایی که اسمشون Source codeه، به کارتون نمیان.
+اگه نمی‌دونید، [همهٔ وزن‌ها](https://github.com/charkhzarrin/Daryad/releases/latest/download/Daryad.zip) رو بگیرید. یه فایل zipه که هر نُه وزن توشه و برای بیشتر کارها کافیه.
 
-توی zip چند تا پوشه هست. اگه نمی‌دونید کدوم رو لازم دارید، `ttf` رو بردارید. برای بیشتر کارها همین کافیه.
+اگه فقط [وزن معمولی](https://github.com/charkhzarrin/Daryad/releases/latest/download/Daryad-Regular.ttf) رو می‌خواید، اون یه فایل تکیه و لازم نیست چیزی رو باز کنید.
 
-اگه فقط یه وزن می‌خواید، لازم نیست کل zip رو بگیرید. توی همون صفحهٔ دانلود، هر وزن یه فایل جدا هم داره؛ مثلاً `Daryad-Regular.ttf` معمولیه و `Daryad-Bold.ttf` پررنگ.
+هر دو تا لینک، مثل دکمه‌های بالای صفحه، همیشه آخرین نسخه رو می‌دن.
 
-بقیهٔ پوشه‌های zip برای این وقت‌هاست:
+بقیهٔ فایل‌ها توی [صفحهٔ دانلود](../../releases/latest) هستن؛ پایینش، قسمت Assets. هر وزن اون‌جا یه فایل جدا داره، مثلاً `Daryad-Bold.ttf` پررنگه. یه zip کامل هم هست که شمارهٔ نسخه توی اسمشه، مثل `Daryad-1.121.zip`. اون‌هایی که اسمشون Source codeه، به کارتون نمیان.
+
+توی zip کامل، غیر از پوشهٔ `ttf` که همون نُه وزنه، این پوشه‌ها هم هست:
 
 | پوشه | کِی لازمش دارید |
 |---|---|

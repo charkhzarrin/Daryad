@@ -17,7 +17,13 @@ A free handwriting typeface for Persian: nine weights, a variable font, and a La
 
 A hand never writes a letter the same way twice, and a typeface has to. The letters of Daryad come from Sima’s handwriting. Every form of every letter was measured each time it came up, then drawn once, from the mean of them all. What is left is the handwriting without its accidents: steady enough for a page of a thousand words, and still plainly written by a person.
 
-**[Download the latest version](../../releases/latest)** · [Install](#install) · [Questions](#faq) · [What has changed](CHANGELOG.en.md) · [This page in Persian](README.md)
+<p>
+  <a href="https://github.com/charkhzarrin/Daryad/releases/latest/download/Daryad-Regular.ttf"><img src="docs/images/button-regular-en.svg" height="36" alt="Download Regular"></a>
+  <a href="https://github.com/charkhzarrin/Daryad/releases/latest/download/Daryad.zip"><img src="docs/images/button-all-en.svg" height="36" alt="Download all weights"></a>
+  <a href="https://github.com/charkhzarrin/Daryad/releases/latest"><img src="docs/images/button-page-en.svg" height="36" alt="Download page"></a>
+</p>
+
+[Which file?](#download) · [Install](#install) · [Questions](#faq) · [What has changed](CHANGELOG.en.md) · [This page in Persian](README.md)
 
 [Weights](#weights) · [Dots and kashida](#dots) · [On a website](#web) · [Languages](#languages) · [Features](#features) · [How it was drawn](#drawn) · [Licence](#licence)
 
@@ -57,9 +63,9 @@ It suits notes, cards, titles, packaging and texts that should sound like a pers
 
 ## <a id="download"></a>Download
 
-Everything is in the zip of the [latest release](../../releases/latest). If you do not know which folder you need, take `ttf`.
+If you do not know which file you need, take [all weights](https://github.com/charkhzarrin/Daryad/releases/latest/download/Daryad.zip): a zip with the nine weights, enough for most uses. [Regular](https://github.com/charkhzarrin/Daryad/releases/latest/download/Daryad-Regular.ttf) is a single font file, with nothing to unpack. Both links, like the buttons at the top, always give the latest release.
 
-If you want one weight only, every font is also there as a file of its own: `Daryad-Regular.ttf` is the regular weight, `Daryad-Variable.ttf` the variable font. For a website the `webfonts` folder is better, since it has the style sheets beside the fonts.
+Everything else is on the [download page](../../releases/latest), under Assets. Every font is there as a file of its own: `Daryad-Bold.ttf` is the bold weight, `Daryad-Variable.ttf` the variable font. For a website the `webfonts` folder of the complete zip is better, since it has the style sheets beside the fonts. That zip has the version in its name, like `Daryad-1.121.zip`, and these folders inside:
 
 | Folder | For |
 |---|---|
